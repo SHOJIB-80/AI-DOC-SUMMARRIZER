@@ -158,9 +158,7 @@ The code does not implement a secure user authentication system, encrypted stora
 No license file is present in the repository, so the project does not currently declare a license.
 
 ## Author
-
-No author metadata is included in the repository files.
-
+MD Sirajul Islam 
 ## Summary
 
 This project provides a simple Python-based document summarization workflow that can generate concise summaries from user input. It uses Gemini when configured and falls back to a built-in summarizer if the model is unavailable. The repository is intentionally minimal and focused on the summarization flow rather than a broader application architecture.
